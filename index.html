@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculato | Muhammad Hussain</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+   <div class="container">
+     <div class="calculator">
+        <input type="text" id="input" disabled placeholder="Click on any Number">
+        <div class="buttons">
+            <div class="btn colored"  onclick="clearAll()">AC</div>
+            <div class="btn colored"  onclick="singleClear()">C</div>
+            <div class="btn colored"  onclick="getValue('%')">%</div>
+            <div class="btn colored"  onclick="getValue('/')">/</div>
+            <div class="btn" onclick="getValue(7)">7</div>
+            <div class="btn" onclick="getValue(8)">8</div>
+            <div class="btn" onclick="getValue(9)">9</div>
+            <div class="btn colored"  onclick="getValue('*')">x</div>
+            <div class="btn" onclick="getValue(4)">4</div>
+            <div class="btn" onclick="getValue(5)">5</div>
+            <div class="btn" onclick="getValue(6)">6</div>
+            <div class="btn colored"  onclick="getValue('-')">-</div>
+            <div class="btn" onclick="getValue(1)">1</div>
+            <div class="btn" onclick="getValue(2)">2</div>
+            <div class="btn" onclick="getValue(3)">3</div>
+            <div class="btn colored"  onclick="getValue('+')">+</div>
+            <div class="btn" onclick="getValue(0)">0</div>
+            <div class="btn" onclick="getValue(0)">0</div>
+            <div class="btn" onclick="getValue('.')">.</div>
+            <div class="btn colored"  onclick="operation()">=</div>
+        </div>
+     </div>
+   </div> 
+
+    <script src="./app.js"></script>
+</body>
+</html>
